@@ -7,6 +7,14 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Page Loader -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-content">
+            <div class="loader-logo gradient-text">FlexiPage</div>
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
     <!-- Animated Stars Background -->
     <div class="stars-container">
         <div class="stars"></div>
@@ -48,14 +56,14 @@
     <section id="home" class="hero">
         <div class="hero-container">
             <div class="hero-content">
-                <h1 class="hero-title">Welcome to Our Amazing Product</h1>
+                <h1 class="hero-title typewriter">Welcome to Our Amazing Product</h1>
                 <p class="hero-description">Transform your business with our innovative solutions. We provide cutting-edge technology to help you succeed in today's competitive market.</p>
                 <div class="hero-buttons">
-                    <a href="#services" class="btn btn-primary">Get Started</a>
-                    <a href="#about" class="btn btn-secondary">Learn More</a>
+                    <a href="#services" class="btn btn-primary btn-morph ripple"><span>Get Started</span></a>
+                    <a href="#about" class="btn btn-secondary btn-morph ripple"><span>Learn More</span></a>
                 </div>
             </div>
-            <div class="hero-image">
+            <div class="hero-image slide-in-right float">
                 <img src="https://via.placeholder.com/600x400/4f46e5/ffffff?text=Hero+Image" alt="Hero Image">
             </div>
         </div>
@@ -64,33 +72,33 @@
     <!-- About Section -->
     <section id="about" class="about">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">About Us</h2>
-                <p class="section-subtitle">We are passionate about delivering excellence</p>
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title text-reveal">About Us</h2>
+                <p class="section-subtitle fade-in-up stagger-1">We are passionate about delivering excellence</p>
             </div>
             <div class="about-content">
-                <div class="about-text">
-                    <h3>Our Story</h3>
+                <div class="about-text slide-in-left">
+                    <h3 class="gradient-text">Our Story</h3>
                     <p>Founded in 2025, we have been at the forefront of innovation, helping businesses transform their operations through technology. Our team of experts is dedicated to providing solutions that drive growth and efficiency.</p>
                     <div class="features">
-                        <div class="feature">
-                            <div class="feature-icon">🚀</div>
+                        <div class="feature fade-in-up stagger-1">
+                            <div class="feature-icon pulse-icon animated-icon">🚀</div>
                             <h4>Innovation</h4>
                             <p>Cutting-edge solutions for modern challenges</p>
                         </div>
-                        <div class="feature">
-                            <div class="feature-icon">🎯</div>
+                        <div class="feature fade-in-up stagger-2">
+                            <div class="feature-icon pulse-icon animated-icon">🎯</div>
                             <h4>Precision</h4>
                             <p>Accurate and targeted approach to every project</p>
                         </div>
-                        <div class="feature">
-                            <div class="feature-icon">⚡</div>
+                        <div class="feature fade-in-up stagger-3">
+                            <div class="feature-icon pulse-icon animated-icon">⚡</div>
                             <h4>Speed</h4>
                             <p>Fast delivery without compromising quality</p>
                         </div>
                     </div>
                 </div>
-                <div class="about-image">
+                <div class="about-image slide-in-right">
                     <img src="https://via.placeholder.com/500x400/10b981/ffffff?text=About+Us" alt="About Us">
                 </div>
             </div>
@@ -100,13 +108,13 @@
     <!-- Services Section -->
     <section id="services" class="services">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Our Services</h2>
-                <p class="section-subtitle">Comprehensive solutions for your business needs</p>
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title gradient-text">Our Services</h2>
+                <p class="section-subtitle fade-in-up stagger-1">Comprehensive solutions for your business needs</p>
             </div>
             <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">💻</div>
+                <div class="service-card scale-in stagger-1 card-3d">
+                    <div class="service-icon animated-icon">💻</div>
                     <h3>Web Development</h3>
                     <p>Custom websites and web applications built with modern technologies</p>
                     <ul>
@@ -115,8 +123,8 @@
                         <li>SEO Optimized</li>
                     </ul>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">📱</div>
+                <div class="service-card scale-in stagger-2 card-3d">
+                    <div class="service-icon animated-icon">📱</div>
                     <h3>Mobile Apps</h3>
                     <p>Native and cross-platform mobile applications for iOS and Android</p>
                     <ul>
@@ -125,8 +133,8 @@
                         <li>Cross-platform</li>
                     </ul>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">☁️</div>
+                <div class="service-card scale-in stagger-3 card-3d">
+                    <div class="service-icon animated-icon">☁️</div>
                     <h3>Cloud Solutions</h3>
                     <p>Scalable cloud infrastructure and deployment solutions</p>
                     <ul>
@@ -135,8 +143,8 @@
                         <li>Scalable Architecture</li>
                     </ul>
                 </div>
-                <div class="service-card">
-                    <div class="service-icon">🎨</div>
+                <div class="service-card scale-in stagger-4 card-3d">
+                    <div class="service-icon animated-icon">🎨</div>
                     <h3>UI/UX Design</h3>
                     <p>Beautiful and intuitive user interfaces that enhance user experience</p>
                     <ul>
@@ -152,12 +160,12 @@
     <!-- Testimonials Section -->
     <section class="testimonials">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">What Our Clients Say</h2>
-                <p class="section-subtitle">Don't just take our word for it</p>
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title gradient-text">What Our Clients Say</h2>
+                <p class="section-subtitle fade-in-up stagger-1">Don't just take our word for it</p>
             </div>
             <div class="testimonials-grid">
-                <div class="testimonial-card">
+                <div class="testimonial-card bounce-in stagger-1">
                     <div class="testimonial-content">
                         <p>"Working with this team has been an absolute pleasure. They delivered exactly what we needed and exceeded our expectations."</p>
                     </div>
@@ -169,7 +177,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="testimonial-card">
+                <div class="testimonial-card bounce-in stagger-2">
                     <div class="testimonial-content">
                         <p>"Professional, reliable, and innovative. Our project was completed on time and within budget. Highly recommended!"</p>
                     </div>
@@ -181,7 +189,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="testimonial-card">
+                <div class="testimonial-card bounce-in stagger-3">
                     <div class="testimonial-content">
                         <p>"The quality of work and attention to detail is outstanding. They truly understand our business needs."</p>
                     </div>
@@ -200,12 +208,12 @@
     <!-- Contact Section -->
     <section id="contact" class="contact">
         <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="section-subtitle">Ready to start your next project?</p>
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title gradient-text">Get In Touch</h2>
+                <p class="section-subtitle fade-in-up stagger-1">Ready to start your next project?</p>
             </div>
             <div class="contact-content">
-                <div class="contact-info">
+                <div class="contact-info slide-in-left">
                     <h3>Contact Information</h3>
                     <div class="contact-item">
                         <div class="contact-icon">📍</div>
@@ -229,20 +237,30 @@
                         </div>
                     </div>
                 </div>
-                <form class="contact-form">
+                <form class="contact-form slide-in-right">
                     <div class="form-group">
                         <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        <span class="error-message"></span>
                     </div>
                     <div class="form-group">
                         <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        <span class="error-message"></span>
                     </div>
                     <div class="form-group">
                         <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        <span class="error-message"></span>
                     </div>
                     <div class="form-group">
                         <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        <span class="error-message"></span>
                     </div>
-                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <button type="submit" class="btn btn-primary btn-morph ripple glow">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loader" style="display: none;">
+                            <span class="loading-spinner-small"></span>
+                            Sending...
+                        </span>
+                    </button>
                 </form>
             </div>
         </div>
